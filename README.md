@@ -1,5 +1,7 @@
 # Full Stack Product Management System
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 This repository contains a simple product management application built with a Node.js/Express backend and a React frontend. The backend exposes REST endpoints backed by MongoDB, while the frontend provides CRUD pages for managing products.
 
 ## Project Structure
@@ -49,5 +51,5 @@ The UI has routes for creating, listing, and editing products.
 
 ## License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+This project is licensed under the MITNC-1.1 License. See the [LICENSE](LICENSE) file for details.
 
